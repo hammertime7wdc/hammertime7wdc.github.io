@@ -70,3 +70,26 @@ header h1{font-size:clamp(2.8rem,8vw,6.5rem)}
 h2{font-size:clamp(1.6rem,3.5vw,2.5rem)}
 .txt h2{font-size:clamp(1.3rem,2.2vw,1.75rem)}
 .next{font-size:1rem}
+
+html{scroll-behavior:smooth;scroll-padding-top:4rem}
+@media(max-width:600px){html{scroll-padding-top:7rem}}
+.block{min-height:0;padding-top:5rem}#work{min-height:0;padding-top:5rem}#contact{padding-top:2rem}
+
+/* let the moving background show through the category bar */
+.strip a{background:transparent}
+
+#courses{padding-top:2rem}.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem;margin:2rem 0}
+.certs a{display:flex;flex-direction:column;justify-content:space-between;gap:.5rem;padding:1.25rem;border:1px solid #fff4;background:#000d}.certs a:hover{border-color:#fff}.certs span{color:#aaa;font-size:.9rem}
+
+.more{margin-bottom:2rem}.more summary{cursor:pointer;font-weight:700;padding:.5rem 0}
+
+/* featured project + three matching cards */
+#work{grid-template-columns:repeat(3,minmax(0,1fr))}
+#work>article{clip-path:none;border:1px solid #888;min-width:0}
+#work>article:first-of-type{grid-column:1/-1}
+#work .art,#work .row:nth-child(even) .art{height:auto;min-height:0;aspect-ratio:16/10;grid-template:minmax(0,1fr)/minmax(0,1fr)}
+#work>article:first-of-type .art{aspect-ratio:auto;height:26rem}
+#work .art>img{object-fit:cover;object-position:top;background:#111}
+#work>article:first-of-type .art>img{object-fit:contain;background:#fff}
+#work .txt{border-top:1px solid #888;padding:1.5rem}
+@media(max-width:900px){#work{grid-template-columns:minmax(0,1fr)}#work>article:first-of-type .art{height:auto;aspect-ratio:2/1}}

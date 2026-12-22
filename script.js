@@ -12,12 +12,11 @@ x.strokeStyle=hit?'#fff':'#ffffff66';x.lineWidth=hit?2.5:1;x.beginPath();
 x.fillStyle=hit?'#fff':'#ffffff88';x.font='12px monospace';x.fillText((hit?'detected ':'tracking ')+'0'+(i+1),px-m,py-m-6)});
 if(!still&&!paused)requestAnimationFrame(draw)}
 size();addEventListener('resize',()=>{size();if(still||paused)draw(0)});draw(0);
-function show(){const h=location.hash.slice(1),p=['work','about'].includes(h)?h:'home';
-document.querySelectorAll('.page').forEach(e=>e.classList.toggle('on',e.dataset.p===p));document.querySelectorAll('nav>a').forEach(a=>a.getAttribute('href')==='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-const order=['home','work','about'],n=order[(order.indexOf(p)+1)%3],x2=document.getElementById('next');x2.href='#'+n;x2.textContent='Next: '+n[0].toUpperCase()+n.slice(1)+' →';scrollTo(0,0)}
-addEventListener('hashchange',show);
+
 const mb=document.getElementById('motion');mb.hidden=still;mb.onclick=()=>{paused=!paused;mb.textContent=paused?'Play motion':'Pause motion';mb.setAttribute('aria-pressed',paused);if(!paused)requestAnimationFrame(draw)};
 const words=['see','read','drive'],wd=document.getElementById('word');let wi=0;
 const turn=(a,b)=>wd.animate([{transform:'perspective(600px) rotateX('+a+'deg)'},{transform:'perspective(600px) rotateX('+b+'deg)'}],{duration:350,easing:'ease-in-out'});
 if(!still)setInterval(()=>{if(paused)return;turn(0,90).onfinish=()=>{wd.textContent=words[++wi%3];turn(-90,0)}},2800);
-const cb=document.getElementById('copy');cb.onclick=()=>{const fail=()=>cb.textContent='Select the address above to copy';try{navigator.clipboard.writeText('sabiojacob10@gmail.com').then(()=>cb.textContent='Copied',fail)}catch(e){fail()}};show();
+const cb=document.getElementById('copy');cb.onclick=()=>{const fail=()=>cb.textContent='Select the address above to copy';try{navigator.clipboard.writeText('sabiojacob10@gmail.com').then(()=>cb.textContent='Copied',fail)}catch(e){fail()}};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll('nav>a').forEach(a=>a.getAttribute('href')==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}),{rootMargin:'-45% 0px -50% 0px'});
+['work','about','contact'].forEach(i=>io.observe(document.getElementById(i)));
