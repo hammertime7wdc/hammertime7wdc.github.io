@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jacob Sabio, portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true">
+</canvas>
+<nav>
+<b>
+<a href="#home">SABIO</a>
+</b>
+<a href="#home">Home</a>
+<a href="#work">Work</a>
+<a href="#about">About &amp; Contact</a>
+<button id="motion" aria-pressed="false">Pause motion</button>
+</nav>
+<header class="page" data-p="home">
+<h1>Machines<br>that <span id="word" style="display:inline-block">see</span>
+</h1>
+<p>I’m Jacob Sabio, a Computer Science student interested in computer vision and defense technology.</p>
+<a class="btn" href="#work">See my work</a>
+</header>
+<div class="strip page" data-p="home">
+<a href="#work">Computer vision</a>
+<a href="#work">Language processing</a>
+<a href="#work">App development</a>
+</div>
+<main>
+<div id="work" class="page" data-p="work">
+<h2 class="head">Selected work</h2>
+<article class="row">
+<div class="art">
+<svg viewBox="0 0 400 220" aria-hidden="true">
+<path d="M200 45L245 125H155Z" stroke="#ff8090"/>
+<path d="M200 70V100M200 108V114M165 125L70 170M235 125L330 170M185 140L140 195M215 140L260 195"/>
+<path d="M80 60V35H110M290 35H320V60"/>
+</svg>
+<img src="traffic.png" alt="Sample sign detections on synthetic test images" onerror="this.remove()">
+<video src="traffic.mp4" autoplay muted loop playsinline onerror="this.remove()">
+</video>
+</div>
+<div class="txt">
+<h2>Traffic sign recognition</h2>
+<p>A group project that recognizes Philippine road signs for a vision-based autonomous 4WD robot. Images show results on synthetic test data.</p>
+<p class="tools">Python / YOLO / PyTorch</p>
+</div>
+</article>
+<article class="row">
+<div class="art">
+<svg viewBox="0 0 400 190" aria-hidden="true">
+<path d="M90 30H180L210 60V165H90ZM115 80H180M115 105H180M115 130H155"/>
+<path d="M210 95H260V50H300M260 95H300M260 95V140H300" stroke-dasharray="6"/>
+<g stroke="#ffc933">
+<circle cx="315" cy="50" r="12"/>
+<circle cx="315" cy="95" r="12"/>
+<circle cx="315" cy="140" r="12"/>
+</g>
+</svg>
+<img src="qualcheck.png" alt="" onerror="this.remove()">
+</div>
+<div class="txt">
+<h2>QualCheck</h2>
+<p>Our thesis: a system that rates student answers against a rubric using BERT embeddings and cosine similarity.</p>
+<p class="tools">Python / BERT / Flet / Supabase</p>
+<a class="btn" href="https://github.com/hammertime7wdc/Thesis-Radioactive-Plutonium-">View code</a>
+</div>
+</article>
+<article class="row">
+<div class="art">
+<svg viewBox="0 0 400 190" aria-hidden="true">
+<rect x="165" y="20" width="70" height="150" rx="10"/>
+<path d="M200 120C170 85 178 60 200 60S230 85 200 120Z" stroke="#ffc933"/>
+<path d="M30 150H110L165 100M235 100L300 60L370 90" stroke-dasharray="7"/>
+</svg>
+<img src="deliveries.png" alt="" onerror="this.remove()">
+</div>
+<div class="txt">
+<h2>LK Deliveries</h2>
+<p>A food delivery app, built as a final project for Software Engineering 2.</p>
+<p class="tools">Python / Flet</p>
+<a class="btn" href="https://github.com/hammertime7wdc/Project_Fooddelivery">View code</a>
+</div>
+</article>
+<article class="row">
+<div class="art">
+<svg viewBox="0 0 400 190" aria-hidden="true">
+<path d="M110 95Q200 10 290 95Q200 180 110 95Z"/>
+<circle cx="200" cy="95" r="30" stroke="#ffc933"/>
+<path d="M60 50V25H90M310 25H340V50M340 140V165H310M90 165H60V140"/>
+</svg>
+<img src="cv.png" alt="Computer vision activity output" onerror="this.remove()">
+</div>
+<div class="txt">
+<h2>Computer vision lab</h2>
+<p>My coursework notebooks for computer vision.</p>
+<p class="tools">Jupyter Notebook</p>
+<a class="btn" href="https://github.com/hammertime7wdc/Computer_Vision">View code</a>
+</div>
+</article>
+</div>
+<section class="block page" id="about" data-p="about">
+<div class="face">Your photo<img src="photo.jpg" alt="Jacob Sabio" onerror="this.remove()">
+</div>
+<div class="bio">
+<h2>About</h2>
+<p>I study at Camarines Sur Polytechnic Colleges, focusing on Python backend development, SQL and database design.</p>
+<div class="cols">
+<div>
+<b>Backend and data</b>
+<p>Python, SQL, MySQL, Supabase</p>
+</div>
+<div>
+<b>AI and vision</b>
+<p>YOLO, PyTorch, BERT</p>
+</div>
+<div>
+<b>Apps and tools</b>
+<p>Flet, Git, GitHub</p>
+</div>
+</div>
+</div>
+</section>
+<section class="block page" id="contact" data-p="about">
+<h2>Get in touch</h2>
+<p style="margin:1.5rem 0">sabiojacob10@gmail.com</p>
+<button class="btn" id="copy" style="background:#fff;color:#000;font:inherit;cursor:pointer">Copy email address</button>
+<br>
+<a class="btn" href="mailto:sabiojacob10@gmail.com">Email</a>
+<a class="btn" href="https://github.com/hammertime7wdc">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/jacob-sabio-1673553b3/">LinkedIn</a>
+<a class="btn" href="https://www.instagram.com/pensive.o1/">Instagram</a>
+<a class="btn" href="https://codesignal.com/learn/profile/cmfb2mc4t000nl7048hvvhl3h">CodeSignal</a>
+</section>
+<a class="next" id="next" href="#work">Next: Work →</a>
+</main>
+<footer>© 2026 Jacob Sabio</footer>
+<script src="script.js">
+</script>
+</body>
+</html>
