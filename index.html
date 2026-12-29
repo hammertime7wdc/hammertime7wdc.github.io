@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Jacob Sabio, portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,35 +20,86 @@
 <button id="motion" aria-pressed="false">Pause motion</button>
 </nav>
 <header>
-<h1>Machines<br>that <span id="word" style="display:inline-block">see</span>
+<div class="hero-copy">
+<p class="eyebrow">COMPUTER VISION · SELECTED PROJECTS</p>
+<h1>Machines<br>that <span id="word">see</span>
 </h1>
-<p>I’m Jacob Sabio, a Computer Science student interested in computer vision and defense technology.</p>
+<p>I’m Jacob Sabio, a Computer Science student focused on computer vision and software projects.</p>
 <a class="btn" href="#work">See my work</a>
+ </div>
+<figure class="hero-art">
+<svg class="s1" viewBox="0 0 400 320" aria-hidden="true">
+<g stroke="#fff" fill="none"><g opacity=".25"><circle cx="200" cy="148" r="60"/><circle cx="200" cy="148" r="105"/><path d="M40 148H360M200 8V288"/></g>
+<circle cx="200" cy="148" r="135" stroke-dasharray="2 8" opacity=".6"/>
+<g class="sweep"><path d="M200 148V13A135 135 0 0 1 295 52Z" fill="#ffffff1c" stroke="none"/><path d="M200 148L295 52"/></g>
+<path d="M14 44V14H44M356 14H386V44M386 252V282H356M44 282H14V252" stroke-width="3"/></g>
+<g class="hover"><path fill="#e8e8e8" d="M200 62C210 66 213 82 213 100L214 132 372 148V160L214 158 209 210 248 232V240L204 234 200 246 196 234 152 240V232L191 210 186 158 28 160V148L186 132 187 100C187 82 190 66 200 62Z"/>
+<ellipse cx="200" cy="90" rx="7" ry="14" fill="#333"/><path d="M200 112V205" stroke="#999" stroke-width="2"/>
+<circle class="blink" cx="30" cy="154" r="4" fill="#fff"/><circle class="blink" cx="370" cy="154" r="4" fill="#fff"/></g>
+<g fill="#bbb" font-size="11" font-family="monospace"><text x="22" y="34">DRONE / DETECTION</text><text x="378" y="34" text-anchor="end">MODEL OUTPUT</text><text x="200" y="310" text-anchor="middle">COMPUTER VISION / PROJECTS</text></g>
+</svg>
+<svg class="s2" viewBox="0 0 400 320" aria-hidden="true">
+<rect x="90" y="30" width="220" height="230" fill="#0b0b0b" stroke="#fff" stroke-width="3"/>
+<path d="M120 70H250M120 100H280M120 130H230M120 160H270" stroke="#777" stroke-width="6"/>
+<path class="line" d="M95 50H305" stroke="#fff" stroke-width="2"/>
+<path class="tick" d="M135 215l20 20 40-45" stroke="#fff" stroke-width="7" fill="none"/>
+<text x="210" y="222" fill="#fff" font-size="13" font-family="monospace">RELEVANT</text>
+<text x="200" y="300" text-anchor="middle" fill="#aaa" font-size="14" font-family="monospace">QUALCHECK / AI ANSWER CHECKER</text>
+</svg>
+<svg class="s3" viewBox="0 0 400 320" aria-hidden="true">
+<path d="M80 270L180 190H220L320 270" stroke="#666" stroke-width="3" fill="none"/>
+<path d="M200 165V260" stroke="#fff" stroke-width="6"/><path d="M170 55H230L272 97V157L230 199H170L128 157V97Z" fill="#111" stroke="#fff" stroke-width="6"/>
+<text x="200" y="143" text-anchor="middle" fill="#fff" font-size="44" font-weight="800">STOP</text>
+<path class="lock" d="M105 62V32H135M265 32H295V62M295 192V222H265M135 222H105V192" stroke="#fff" stroke-width="4" fill="none"/>
+<text x="200" y="300" text-anchor="middle" fill="#aaa" font-size="14" font-family="monospace">TRAFFIC SIGN DETECTION</text>
+</svg>
+<svg class="s4" viewBox="0 0 400 320" aria-hidden="true">
+<rect x="64" y="30" width="272" height="260" fill="#090909" stroke="#fff" stroke-width="3"/>
+<text x="88" y="61" fill="#fff" font-size="13" font-family="monospace">MESSAGE CLASSIFIER</text>
+<path d="M88 76H312" stroke="#777"/>
+<rect x="88" y="94" width="224" height="68" fill="#111" stroke="#777"/>
+<circle cx="105" cy="113" r="4" fill="#fff"/>
+<text x="119" y="117" fill="#ddd" font-size="12" font-family="monospace">FREE GIFT — CLAIM NOW</text>
+<path d="M104 133H206" stroke="#777" stroke-width="3"/>
+<rect x="249" y="133" width="50" height="18" fill="#fff"/>
+<text x="274" y="146" text-anchor="middle" fill="#000" font-size="10" font-family="monospace">SPAM</text>
+<rect x="88" y="176" width="224" height="68" fill="#111" stroke="#777"/>
+<circle cx="105" cy="195" r="4" fill="#fff"/>
+<text x="119" y="199" fill="#ddd" font-size="12" font-family="monospace">TEAM MEETING AT 2 PM</text>
+<path d="M104 215H206" stroke="#777" stroke-width="3"/>
+<rect x="249" y="215" width="50" height="18" fill="#fff"/>
+<text x="274" y="228" text-anchor="middle" fill="#000" font-size="10" font-family="monospace">HAM</text>
+<text x="200" y="274" text-anchor="middle" fill="#aaa" font-size="11" font-family="monospace">BERT · ROBERTA · DISTILBERT</text>
+</svg>
+<figcaption class="hero-caption"><span>COMPUTER VISION</span><span>DRONE · SIGNS · QUALCHECK · SPAM/HAM</span></figcaption>
+</figure>
 </header>
-<div class="strip">
-<a href="#work">Computer vision</a>
-<a href="#work">Language processing</a>
-<a href="#work">App development</a>
-</div>
 <main>
 <div id="work">
 <h2 class="head">Selected work</h2>
 <article class="row">
 <div class="art">
 <svg viewBox="0 0 400 220" aria-hidden="true">
-<path d="M200 45L245 125H155Z" stroke="#ff8090"/>
+<path d="M200 45L245 125H155Z" stroke="#fff"/>
 <path d="M200 70V100M200 108V114M165 125L70 170M235 125L330 170M185 140L140 195M215 140L260 195"/>
 <path d="M80 60V35H110M290 35H320V60"/>
 </svg>
 <img src="traffic.png" alt="Sample sign detections on synthetic test images" onerror="this.remove()">
-<video src="traffic.mp4" autoplay muted loop playsinline onerror="this.remove()">
-</video>
 </div>
 <div class="txt">
 <h2>Traffic sign recognition</h2>
-<p>A group project that recognizes Philippine road signs for a vision-based autonomous 4WD robot. Images show results on synthetic test data.</p>
-<p><b>My part:</b> I built the system and improved its design.</p>
+<p>A group project detecting Philippine road signs for a vision-based autonomous 4WD robot.</p>
+<p><b>My contribution:</b> detection system and interface improvements.</p>
 <p class="tools">Python / YOLO / PyTorch</p>
+<details class="case-study">
+<summary>Read case study</summary>
+<div class="case-grid">
+<div><h3>Challenge</h3><p>Recognize Philippine road signs as part of an autonomous 4WD robot project.</p></div>
+<div><h3>My work</h3><p>Contributed to the sign-detection system and improved its interface.</p></div>
+<div><h3>Technical focus</h3><p>Python, YOLO, and PyTorch.</p></div>
+</div>
+</details>
+<a class="btn" href="https://github.com/hammertime7wdc/Computer-vision_project">View code</a>
 </div>
 </article>
 <article class="row">
@@ -56,7 +107,7 @@
 <svg viewBox="0 0 400 190" aria-hidden="true">
 <path d="M90 30H180L210 60V165H90ZM115 80H180M115 105H180M115 130H155"/>
 <path d="M210 95H260V50H300M260 95H300M260 95V140H300" stroke-dasharray="6"/>
-<g stroke="#ffc933">
+<g stroke="#d7d7d7">
 <circle cx="315" cy="50" r="12"/>
 <circle cx="315" cy="95" r="12"/>
 <circle cx="315" cy="140" r="12"/>
@@ -69,14 +120,35 @@
 <p>Our thesis: a system that rates student answers against a rubric using BERT embeddings and cosine similarity.</p>
 <p><b>My part:</b> I built the system and improved its design.</p>
 <p class="tools">Python / BERT / Flet / Supabase</p>
+<details class="case-study">
+<summary>Read case study</summary>
+<div class="case-grid">
+<div><h3>Challenge</h3><p>Compare a student's answer with rubric expectations.</p></div>
+<div><h3>My work</h3><p>Built the answer-checking system and improved its design.</p></div>
+<div><h3>Technical focus</h3><p>BERT embeddings and cosine similarity, with Python, Flet, and Supabase.</p></div>
+</div>
+</details>
 <a class="btn" href="https://github.com/hammertime7wdc/Thesis-Radioactive-Plutonium-">View code</a>
 </div>
 </article>
+<article class="row"><div class="art"><svg viewBox="0 0 400 190" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3"><rect x="120" y="45" width="160" height="100"/><path d="M120 45L200 105L280 45"/></svg>
+<img src="spam.png" alt="Spam detection app" onerror="this.remove()"></div>
+<div class="txt"><h2>Spam or ham detection</h2><p>Classifies messages with BERT, RoBERTa, or DistilBERT and displays each model’s confidence.</p><p class="tools">Python / BERT / RoBERTa / DistilBERT / Flet</p>
+<details class="case-study">
+<summary>Read case study</summary>
+<div class="case-grid">
+<div><h3>Challenge</h3><p>Classify a message as spam or ham.</p></div>
+<div><h3>Project focus</h3><p>Compare BERT, RoBERTa, and DistilBERT predictions.</p></div>
+<div><h3>Output</h3><p>Show the classification and each model's confidence.</p></div>
+</div>
+</details>
+<a class="btn" href="https://github.com/hammertime7wdc/nlp-final-project">View code</a></div></article>
+
 <article class="row">
 <div class="art">
 <svg viewBox="0 0 400 190" aria-hidden="true">
 <rect x="165" y="20" width="70" height="150" rx="10"/>
-<path d="M200 120C170 85 178 60 200 60S230 85 200 120Z" stroke="#ffc933"/>
+<path d="M200 120C170 85 178 60 200 60S230 85 200 120Z" stroke="#d7d7d7"/>
 <path d="M30 150H110L165 100M235 100L300 60L370 90" stroke-dasharray="7"/>
 </svg>
 <img src="deliveries.png" alt="" onerror="this.remove()">
@@ -86,6 +158,14 @@
 <p>A food delivery app, built as a final project for Software Engineering 2.</p>
 <p><b>My part:</b> I built the system and improved its design.</p>
 <p class="tools">Python / Flet</p>
+<details class="case-study">
+<summary>Read case study</summary>
+<div class="case-grid">
+<div><h3>Project</h3><p>A food delivery app built for a Software Engineering 2 final project.</p></div>
+<div><h3>My work</h3><p>Built the system and improved its design.</p></div>
+<div><h3>Technical focus</h3><p>Python and Flet.</p></div>
+</div>
+</details>
 <a class="btn" href="https://github.com/hammertime7wdc/Project_Fooddelivery">View code</a>
 </div>
 </article>
@@ -93,7 +173,7 @@
 <div class="art">
 <svg viewBox="0 0 400 190" aria-hidden="true">
 <path d="M110 95Q200 10 290 95Q200 180 110 95Z"/>
-<circle cx="200" cy="95" r="30" stroke="#ffc933"/>
+<circle cx="200" cy="95" r="30" stroke="#d7d7d7"/>
 <path d="M60 50V25H90M310 25H340V50M340 140V165H310M90 165H60V140"/>
 </svg>
 <img src="cv.png" alt="Computer vision activity output" onerror="this.remove()">
@@ -111,7 +191,7 @@
 </div>
 <div class="bio">
 <h2>About</h2>
-<p>I study at Camarines Sur Polytechnic Colleges, focusing on Python backend development, SQL and database design.</p>
+<p>I’m a Computer Science student at Camarines Sur Polytechnic Colleges, interested in computer vision and software engineering. I’ve worked on traffic sign recognition for an autonomous robot, a rubric-based answer checker for our thesis, and a food delivery app. I’m focusing on Python backend development and database design. I’m looking for an internship where I can build computer vision or backend systems.</p>
 <div class="cols">
 <div>
 <b>Backend and data</b>

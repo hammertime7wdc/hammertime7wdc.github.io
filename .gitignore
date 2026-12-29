@@ -1,0 +1,17 @@
+.tsupgrader/
+node_modules/
+.github/
+
+# Local-only test harness
+/package.json
+/tests/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Package-manager logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
