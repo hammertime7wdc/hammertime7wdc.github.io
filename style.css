@@ -357,3 +357,7 @@ header>.hero-art{justify-self:end;max-width:34rem}
 .case-grid h3{color:#fff;font:600 .68rem/1.4 "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase}
 #work .case-grid p{margin:.25rem 0 0!important;color:#aaa;font-size:.82rem;line-height:1.55}
 .case-study summary:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+@media(max-width:900px){
+  header>.hero-art{width:min(100%,24rem);max-width:24rem;aspect-ratio:16/10}
+}
